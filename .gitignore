@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Runtime state: scan cursors and intent records. Contains no secrets, but it is
+# per-deployment data and must not be shared between environments.
+data/state.json

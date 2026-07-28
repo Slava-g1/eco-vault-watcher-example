@@ -1,0 +1,24 @@
+{
+  "name": "eco-vault-watcher-example",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference implementation of a vault-funding watcher that publishes and funds Eco Portal intents once their source-chain vault receives the expected ERC-20 deposit.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "viem": "^2.37.3",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

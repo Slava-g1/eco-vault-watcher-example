@@ -1,0 +1,47 @@
+[
+  {
+    "_comment": "Placeholder values only. Every field below comes from your intent creation step: the intent struct you built, the intent hash derived from it, and the vault address derived for that intent. Copy this file to data/intents.json and replace all values. Optional runtime fields (state, publishAttempts) are filled in by the watcher and can be omitted here.",
+
+    "intentHash": "0x1111111111111111111111111111111111111111111111111111111111111111",
+    "sourceChainId": 1,
+    "sourcePortal": "0x1111111111111111111111111111111111111111",
+    "vaultAddress": "0x2222222222222222222222222222222222222222",
+    "sourceToken": "0x3333333333333333333333333333333333333333",
+    "amountToSend": "1000000",
+
+    "intent": {
+      "destination": "10",
+      "route": {
+        "salt": "0x4444444444444444444444444444444444444444444444444444444444444444",
+        "deadline": "1800000000",
+        "portal": "0x5555555555555555555555555555555555555555",
+        "nativeAmount": "0",
+        "tokens": [
+          {
+            "token": "0x6666666666666666666666666666666666666666",
+            "amount": "1000000"
+          }
+        ],
+        "calls": [
+          {
+            "target": "0x6666666666666666666666666666666666666666",
+            "data": "0x",
+            "value": "0"
+          }
+        ]
+      },
+      "reward": {
+        "deadline": "1800000000",
+        "creator": "0x7777777777777777777777777777777777777777",
+        "prover": "0x8888888888888888888888888888888888888888",
+        "nativeAmount": "0",
+        "tokens": [
+          {
+            "token": "0x3333333333333333333333333333333333333333",
+            "amount": "1000000"
+          }
+        ]
+      }
+    }
+  }
+]
